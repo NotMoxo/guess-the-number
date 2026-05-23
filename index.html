@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Guess My Number!</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="game-wrap">
+      <div class="game-header">
+        <h1 class="game-title">Guess My Number!</h1>
+        <p class="game-sub">(Between 1 and 20)</p>
+        <div class="number-box" id="numBox">?</div>
+      </div>
+      <div class="game-body">
+        <div class="left-panel">
+          <p class="panel-label">Your guess</p>
+          <input
+            class="guess-input"
+            id="guessInput"
+            type="number"
+            min="1"
+            max="20"
+            placeholder="?"
+          />
+          <button class="btn-check" id="checkBtn">Check!</button>
+          <button class="btn-again" id="againBtn">Again!</button>
+        </div>
+        <div class="right-panel">
+          <p class="panel-label">Status</p>
+          <div class="message-box" id="msgBox">Start guessing...</div>
+          <div class="stat-row">
+            <span class="stat-label">Score</span>
+            <span class="stat-val" id="scoreVal">20</span>
+          </div>
+          <div class="hint-bar">
+            <div class="hint-fill" id="hintFill"></div>
+          </div>
+          <div class="stat-row">
+            <span class="stat-label">Highscore</span>
+            <span class="stat-val" id="highVal">0</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
